@@ -1,0 +1,14 @@
+# Employee Salary Calculator
+
+basic = float(input("Enter Basic Salary: "))
+
+pf = basic * 0.10
+tax = basic * 0.05
+
+net = basic - pf - tax
+
+print("\nSalary Details")
+print("Basic Salary:", basic)
+print("PF:", pf)
+print("Tax:", tax)
+print("Net Salary:", net)
